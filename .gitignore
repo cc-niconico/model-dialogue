@@ -1,0 +1,44 @@
+# 本地临时材料
+/work/
+
+# Flutter 构建产物和缓存
+/.dart_tool/
+/.flutter-plugins-dependencies
+/build/
+/android/build/
+/coverage/
+
+# 本地密钥和签名文件
+.env
+.env.local
+*.jks
+*.keystore
+/android/key.properties
+
+# Flutter 工程模板中的本地文件
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+*.iml
+*.ipr
+*.iws
+.idea/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.pub-cache/
+.pub/
+app.*.symbols
+app.*.map.json
+/android/app/debug
+/android/app/profile
+/android/app/release
+.widget_preview/
